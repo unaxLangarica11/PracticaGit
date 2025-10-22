@@ -27,7 +27,7 @@ public class Main {
         obtenerHora();
 
         ////////////////////////////
-        nombre = JOptionPane.showInputDialog("Introduzca su nombre");
+        String nombre = JOptionPane.showInputDialog("Introduzca su nombre");
         JOptionPane.showMessageDialog(null,"Su nombre es " + nombre );
 
     }
